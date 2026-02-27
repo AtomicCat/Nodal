@@ -2,6 +2,8 @@
 import Foundation
 import Testing
 
+@MainActor
+@Suite(.serialized)
 struct XMLValueNumberPerformanceTests {
     private let sampleCount = 100_000
     private let rounds = 5
